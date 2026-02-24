@@ -1,0 +1,12 @@
+[
+  {"term": "baraf", "definition": "Ice, frozen water", "partOfSpeech": "noun", "gender": "masculine", "plural": "barafyo", "example": "Barafku wuu dhalaalayaa.", "root": "b-r-f"},
+  {"term": "biyo", "definition": "Water", "partOfSpeech": "noun", "gender": "feminine", "example": "Biyaha waa qabow."},
+  {"term": "qorrax", "definition": "Sun, sunlight", "partOfSpeech": "noun", "gender": "feminine", "example": "Qorraxdu waa kulushay."},
+  {"term": "dayax", "definition": "Moon", "partOfSpeech": "noun", "gender": "masculine", "example": "Dayaxu wuu iftiimayaa."},
+  {"term": "xiddig", "definition": "Star", "partOfSpeech": "noun", "gender": "feminine", "plural": "xiddigaha", "example": "Xiddigaha waa badan yihiin."},
+  {"term": "roob", "definition": "Rain", "partOfSpeech": "noun", "gender": "masculine", "example": "Roobku wuu da'ayaa."},
+  {"term": "dabaal", "definition": "Celebration, festival", "partOfSpeech": "noun", "gender": "masculine", "plural": "dabaalado"},
+  {"term": "buug", "definition": "Book", "partOfSpeech": "noun", "gender": "masculine", "plural": "buugaag", "example": "Buugan waa fiican yahay."},
+  {"term": "macallim", "definition": "Teacher", "partOfSpeech": "noun", "gender": "masculine", "plural": "macallimiinta", "example": "Macallinkaygu waa wanaagsan yahay."},
+  {"term": "aqoon", "definition": "Knowledge, wisdom", "partOfSpeech": "noun", "gender": "feminine", "example": "Aqoontu waa iftiin."}
+]
